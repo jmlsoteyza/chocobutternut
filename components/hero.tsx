@@ -218,7 +218,7 @@ export default function Hero() {
           />
         </a> */}
         <a
-          href="#contact"
+          href="contact"
           className="group text-text-primary hover:text-text-highlight focus-visible:text-text-highlight mt-6 flex w-fit flex-row items-center gap-1 transition-colors duration-300 motion-reduce:transition-none"
         >
           <span className="text-text-highlight relative pb-0.5 text-[15px] font-medium tracking-tight uppercase">

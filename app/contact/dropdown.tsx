@@ -18,7 +18,9 @@ export default function ServiceDropdown() {
 
   return (
     <div className="relative flex flex-col">
-      <label className="text-text-highlight text-sm">What do you need?</label>
+      <label className="text-xs font-medium tracking-tight text-white/80 uppercase">
+        What do you need?
+      </label>
 
       <button
         type="button"
@@ -28,7 +30,6 @@ export default function ServiceDropdown() {
         <span className={selected ? '' : 'text-[#8A8A92]'}>
           {selected || 'Select a service'}
         </span>
-
         <ChevronDown
           size={16}
           className={`transition-transform duration-100 ${
