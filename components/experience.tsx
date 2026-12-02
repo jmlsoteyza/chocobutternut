@@ -37,7 +37,7 @@ const experienceData: ExperienceItem[] = [
       src: '/reroas_logo.svg',
       alt: 'trueroas logo'
     },
-    skills: ['React', 'NextJS', 'Supabase']
+    skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS']
   },
   {
     id: 2,
@@ -55,7 +55,13 @@ const experienceData: ExperienceItem[] = [
       src: '/reroas_logo.svg',
       alt: 'trueroas logo'
     },
-    skills: ['React', 'NextJS', 'Supabase']
+    skills: [
+      'Next.js',
+      'Material UI',
+      'Cloud Firestore',
+      'Google BigQuery',
+      '3+ more'
+    ]
   },
   {
     id: 3,
@@ -73,7 +79,7 @@ const experienceData: ExperienceItem[] = [
       src: '/reroas_logo.svg',
       alt: 'trueroas logo'
     },
-    skills: ['React', 'NextJS', 'Supabase']
+    skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more']
   }
 ];
 
@@ -113,10 +119,10 @@ export default function Experience() {
                 key={id}
                 className="group relative -mx-5 flex cursor-pointer gap-4 overflow-hidden rounded-xl p-5 text-sm transition duration-300 hover:border-white/20 hover:bg-white/[0.04]"
               >
-                <div className="flex size-9.5 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-[#111] transition-colors duration-300 group-hover:border-white/20">
+                <div className="flex size-9.5 shrink-0 items-center justify-center rounded-lg border border-white/5 bg-[#0F0F11] transition-colors duration-300 group-hover:border-white/20">
                   <Image {...logo} />
                 </div>
-                <div className="flex w-full flex-col gap-1">
+                <div className="flex w-full flex-col">
                   <div className="flex w-full items-start justify-between gap-4">
                     <div className="flex flex-col">
                       <div className="inline-flex items-center gap-1">
@@ -141,14 +147,14 @@ export default function Experience() {
                     </div>
                     <span className="shrink-0 text-[13px]">{year}</span>
                   </div>
-                  <p className="text-text-primary pt-3 text-[14.5px] leading-relaxed">
+                  <p className="text-text-primary pt-4 text-[14.5px] leading-relaxed">
                     {description}
                   </p>
-                  <div className="flex flex-row gap-2 pt-2 text-xs">
+                  <div className="flex flex-row flex-wrap gap-2.5 pt-3.5 text-xs">
                     {skills.map((skill) => (
                       <span
                         key={skill}
-                        className="border-border-line rounded-full border bg-black px-4 py-1 text-[13px] font-medium text-white/80 transition-colors duration-300 group-hover:text-white"
+                        className="border-border-line rounded-md border bg-[#0C0C0F] px-4 py-1.5 text-[13px] leading-tight font-medium text-white/80 transition-colors duration-300 group-hover:text-white"
                       >
                         {skill}
                       </span>
