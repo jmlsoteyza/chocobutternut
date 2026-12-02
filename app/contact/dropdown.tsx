@@ -19,7 +19,7 @@ export default function ServiceDropdown() {
   return (
     <div className="relative flex flex-col">
       <label className="text-xs font-medium tracking-tight text-white/80 uppercase">
-        What do you need?
+        What do you want to build?
       </label>
 
       <button

@@ -31,7 +31,7 @@ export default function Contact() {
               name="name"
               type="text"
               placeholder="Your name"
-              className="text-text-highlight mt-1.5 w-full rounded-md border border-[#3A3A42] px-4 py-3 text-sm placeholder:text-sm placeholder:text-[#8A8A92] focus:border-white/86 focus:outline-none"
+              className="text-text-highlight mt-1.5 w-full rounded-md border border-[#3A3A42] px-3.5 py-2.5 text-sm placeholder:text-sm placeholder:text-[#8A8A92] focus:border-white/86 focus:outline-none"
             />
           </div>
 
@@ -47,7 +47,7 @@ export default function Contact() {
               name="email"
               type="email"
               placeholder="You@email.com"
-              className="text-text-highlight mt-1.5 w-full rounded-md border border-[#3A3A42] px-4 py-3 text-sm placeholder:text-sm placeholder:text-[#8A8A92] focus:border-white/86 focus:outline-none"
+              className="text-text-highlight mt-1.5 w-full rounded-md border border-[#3A3A42] px-3.5 py-2.5 text-sm placeholder:text-sm placeholder:text-[#8A8A92] focus:border-white/86 focus:outline-none"
             />
           </div>
         </div>
@@ -67,7 +67,7 @@ export default function Contact() {
               name="message"
               placeholder="What you're building, who is it for, what isn't working today"
               rows={6}
-              className="text-text-highlight mt-2 w-full resize-none rounded-md border border-[#3A3A42] px-4 py-3 text-sm outline-none placeholder:text-sm placeholder:text-[#8A8A92] focus:border-white/86"
+              className="text-text-highlight mt-2 w-full resize-none rounded-md border border-[#3A3A42] px-3.5 py-2.5 text-sm outline-none placeholder:text-sm placeholder:text-[#8A8A92] focus:border-white/86"
             />
           </div>
           <span className="pt-1.5 text-xs">
@@ -78,7 +78,12 @@ export default function Contact() {
           <div className="flex-1">
             <span className="text-xs">
               Prefer email? Write to{' '}
-              <span className="text-white/80">jmlsoteyza.dev@gmail.com</span>
+              <a
+                href="mailto:jmlsoteyza.dev@gmail.com"
+                className="text-white/80 transition-colors hover:text-white"
+              >
+                jmlsoteyza.dev@gmail.com
+              </a>
             </span>
           </div>
           <div>
