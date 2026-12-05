@@ -1,5 +1,5 @@
 import Certifications from '@/components/certifications';
-import Experience from '@/components/experience';
+import Experience from '@/components/experience/experience';
 import Hero from '@/components/hero';
 import Process from '@/components/process';
 import Projects from '@/components/projects';
