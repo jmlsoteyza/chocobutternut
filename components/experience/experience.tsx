@@ -1,5 +1,4 @@
 import { ArrowUpRight, ChevronRight } from 'lucide-react';
-import Image from 'next/image';
 import { experienceData } from './experienceData';
 
 export default function Experience() {

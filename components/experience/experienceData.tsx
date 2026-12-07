@@ -56,7 +56,7 @@ export const experienceData: ExperienceItem[] = [
     link: 'www.com',
     description:
       'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work. I usually focus on system design first, then translate those architectural decisions into clean code.',
-    logo: TrueRoasLogo,
+    logo: AnteriorLogo,
     skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more']
   }
 ];
@@ -81,8 +81,71 @@ export function TrueRoasLogo(props: SVGProps<SVGSVGElement>) {
 
 export function AnteriorLogo(props: SVGProps<SVGSVGElement>) {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
-      {/* paths from the Anterior svg */}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1024 1024"
+      aria-hidden="true"
+      {...props}
+    >
+      <defs>
+        {/* Gradients */}
+        <linearGradient id="b" x1="35%" y1="5%" x2="70%" y2="85%">
+          <stop offset="0%" stopColor="#a6a8ab" />
+          <stop offset="50%" stopColor="#9a9c9f" />
+          <stop offset="100%" stopColor="#c8cacd" />
+        </linearGradient>
+
+        <linearGradient id="c" x1="20%" y1="60%" x2="65%" y2="30%">
+          <stop offset="0%" stopColor="#76787b" stopOpacity=".65" />
+          <stop offset="100%" stopColor="#a6a8ab" stopOpacity="0" />
+        </linearGradient>
+
+        <linearGradient id="e" x1="15%" y1="50%" x2="90%" y2="80%">
+          <stop offset="0%" stopColor="#b8babc" />
+          <stop offset="45%" stopColor="#acaeb0" />
+          <stop offset="100%" stopColor="#939598" />
+        </linearGradient>
+
+        <linearGradient id="g" x1="5%" y1="85%" x2="85%" y2="85%">
+          <stop offset="0%" stopColor="#6d6e71" />
+          <stop offset="40%" stopColor="#8e9093" />
+          <stop offset="75%" stopColor="#acaeb0" />
+          <stop offset="100%" stopColor="#939598" />
+        </linearGradient>
+
+        <linearGradient id="f" x1="10%" y1="75%" x2="90%" y2="85%">
+          <stop offset="0%" stopColor="#a7a9ac" />
+          <stop offset="35%" stopColor="#dcdee0" />
+          <stop offset="65%" stopColor="#c2c4c6" />
+          <stop offset="100%" stopColor="#9d9fa2" />
+        </linearGradient>
+
+        {/* Clip paths */}
+        <clipPath id="a">
+          <path d="M465 55c18-27 53-27 70 1l201 369c20 37-14 78-54 62L372 365c-32-13-43-53-25-83Z" />
+        </clipPath>
+
+        <clipPath id="d">
+          <path d="M248 492c24-44 78-61 125-43l392 150c43 16 79 49 99 90l131 246c16 31-6 68-41 68H825c-33 0-65-13-89-35L570 818c-68-62-176-42-217 41l-51 99c-15 28-44 45-75 45H52c-32 0-52-35-37-63Z" />
+        </clipPath>
+      </defs>
+
+      <g clipPath="url(#a)">
+        <path fill="url(#b)" d="M300 0h500v520H300z" />
+        <path d="M485 20q30 240 270 455l-445 35V20Z" fill="url(#c)" />
+      </g>
+
+      <g clipPath="url(#d)">
+        <path fill="url(#e)" d="M0 420h1024v600H0z" />
+        <path
+          d="M105 745c225-125 465-70 635 80 95 83 185 120 284 130v69H0Z"
+          fill="url(#f)"
+        />
+        <path
+          d="M105 745c205-35 385 40 525 160 95 80 200 98 394 98v21H0Z"
+          fill="url(#g)"
+        />
+      </g>
     </svg>
   );
 }
