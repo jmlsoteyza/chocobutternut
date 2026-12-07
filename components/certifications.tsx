@@ -1,6 +1,6 @@
 'use client';
 
-import { certificationsData } from '@/app/data/certificationsData';
+import { certificationsData } from '@/app/certifications/certificationsData';
 import { ArrowUpRight, ChevronRight } from 'lucide-react';
 import Image from 'next/image';
 import { useState } from 'react';

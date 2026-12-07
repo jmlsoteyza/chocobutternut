@@ -23,7 +23,7 @@ export const experienceData: ExperienceItem[] = [
     role: 'Fullstack Engineer',
     link: 'trueroas.com',
     description:
-      'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work. I usually focus on system design first, then translate those architectural decisions into clean code.',
+      'Oversaw the UI/UX of TrueRoas web application as a developer, resolving user experience bugs, designing intuitive interfaces, and turning design discussions into functional features, while using Hotjar to fix website issues (including unusual errors and mobile user challenges), Firebase and BigQuery to analyze data and improve app performance, and building an SEO-friendly system to boost search visibility.',
     logo: TrueRoasLogo,
     skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS']
   },

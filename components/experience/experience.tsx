@@ -21,7 +21,7 @@ export default function Experience() {
             />
           </span>
         </div>
-        <div className="flex flex-col gap-6 pt-6">
+        <div className="flex flex-col gap-4 pt-6">
           {experienceData.map(
             ({
               id,
@@ -38,29 +38,27 @@ export default function Experience() {
               return (
                 <div
                   key={id}
-                  className="group relative -mx-5 flex cursor-pointer gap-4 overflow-hidden rounded-xl p-5 text-sm transition duration-300 hover:border-white/20 hover:bg-white/[0.04]"
+                  className="group relative -mx-5 flex cursor-pointer gap-5 overflow-hidden rounded-xl px-4 py-6 text-sm transition duration-200 hover:border-white/20 hover:bg-white/4"
                 >
-                  <div className="flex size-9.5 shrink-0 items-center justify-center rounded-lg border border-white/5 bg-[#0F0F11] transition-colors duration-300 group-hover:border-white/20">
-                    <Logo className="size-5 text-white/70 transition-colors duration-300 group-hover:text-[#4357E0]" />
+                  <div className="flex size-9.5 shrink-0 items-center justify-center rounded-lg border border-white/5 bg-[#0F0F11] transition-colors duration-200">
+                    <Logo className="size-5 text-white/80 transition-colors duration-200 group-hover:text-[#4357E0]" />
                   </div>
                   <div className="flex w-full flex-col">
                     <div className="flex w-full items-start justify-between gap-4">
                       <div className="flex flex-col">
                         <div className="inline-flex items-center gap-1">
-                          <h3 className="text-text-highlight text-base font-medium">
+                          <h3 className="text-text-highlight text-base font-semibold">
                             {role}
                           </h3>
                           <ArrowUpRight
                             size={16}
                             strokeWidth={2}
                             color="white"
-                            className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                            className="transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1"
                           />
                         </div>
-                        <p className="text-text-highlight pt-0.5 font-medium">
-                          {company}
-                        </p>
-                        <div className="inline-flex flex-wrap items-center gap-2 pt-0.5 text-sm">
+                        <p className="font-medium text-white/80">{company}</p>
+                        <div className="inline-flex flex-wrap items-center gap-2 pt-0.5 text-[13px] font-medium">
                           <p>{location}</p>
                           <span className="text-text-small">·</span>
                           <p>{workType}</p>
@@ -68,14 +66,14 @@ export default function Experience() {
                       </div>
                       <span className="shrink-0 text-[13px]">{year}</span>
                     </div>
-                    <p className="text-text-primary pt-4 text-[14.5px] leading-relaxed">
+                    <p className="text-text-primary pt-4 text-[14.5px] leading-5.5">
                       {description}
                     </p>
-                    <div className="flex flex-row flex-wrap gap-2.5 pt-3.5 text-xs">
+                    <div className="flex flex-row flex-wrap gap-2 pt-5 text-xs">
                       {skills.map((skill) => (
                         <span
                           key={skill}
-                          className="border-border-line rounded-md border bg-[#0C0C0F] px-4 py-1.5 text-[13px] leading-tight font-medium text-white/80 transition-colors duration-300 group-hover:text-white"
+                          className="rounded-md border border-[#27272B] bg-[#0C0C0F] px-4.5 py-1.5 text-[13px] leading-tight font-medium text-white/80 transition-colors duration-200 group-hover:text-white"
                         >
                           {skill}
                         </span>
