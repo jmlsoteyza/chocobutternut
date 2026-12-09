@@ -39,7 +39,7 @@ export default function Experience() {
                   key={id}
                   className="group relative -mx-5 flex cursor-pointer gap-5 overflow-hidden rounded-xl px-4 py-6 text-sm transition duration-200 hover:border-white/20 hover:bg-white/4"
                 >
-                  <div className="flex size-9.5 shrink-0 items-center justify-center rounded-lg border border-white/5 bg-[#0F0F11] transition-colors duration-200">
+                  <div className="flex size-9.5 shrink-0 items-center justify-center rounded-lg bg-[#0F0F11] transition-colors duration-200">
                     <Logo className="size-5 text-white/80 transition-colors duration-200 group-hover:text-[#4357E0]" />
                   </div>
                   <div className="flex w-full flex-col">
