@@ -29,7 +29,8 @@ export const experienceData: ExperienceItem[] = [
       'Oversaw the UI/UX of TrueRoas web application as a developer, resolving user experience bugs, designing intuitive interfaces, and turning design discussions into functional features, while using Hotjar to fix website issues (including unusual errors and mobile user challenges), Firebase and BigQuery to analyze data and improve app performance, and building an SEO-friendly system to boost search visibility.',
     skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS'],
     logo: HouseOfInasalLogo,
-    logoSize: 'size-6'
+    logoHoverColor: '#27272A',
+    logoSize: 'size-6.5'
   },
   {
     id: 2,
@@ -62,7 +63,8 @@ export const experienceData: ExperienceItem[] = [
     description:
       'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work. I usually focus on system design first, then translate those architectural decisions into clean code.',
     skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more'],
-    logo: AnteriorLogo
+    logo: AnteriorLogo,
+    logoHoverColor: '#your-brand-color'
   }
 ];
 
@@ -96,12 +98,12 @@ export function HouseOfInasalLogo(props: SVGProps<SVGSVGElement>) {
     >
       <defs>
         <mask id="house-cutout">
-          <rect width="512" height="512" fill="white" />
-          <circle cx="264" cy="322" r="99" fill="black" />
+          <rect width="512" height="512" fill="currentColor" />
+          <circle cx="264" cy="322" r="99" fill="currentColor" />
         </mask>
       </defs>
-      <circle cx="264" cy="322" r="99" fill="#FFFFFF" />
-      <g fill="#3F3F46" mask="url(#house-cutout)">
+      <circle cx="264" cy="322" r="99" fill="white" />
+      <g fill="#CFCFCF" mask="url(#house-cutout)">
         <rect x="136" y="102" width="47" height="17" rx="5" />
         <path d="M137 125 H183 V188 H137 Z" />
         <rect x="339" y="125" width="65" height="16" rx="5" />
