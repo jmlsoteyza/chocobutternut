@@ -1,5 +1,6 @@
 import { ArrowUpRight, ChevronRight } from 'lucide-react';
 import { experienceData } from './experienceData';
+import { CSSProperties } from 'react';
 
 export default function Experience() {
   return (
@@ -31,16 +32,24 @@ export default function Experience() {
               logo,
               skills,
               workType,
-              location
+              location,
+              logoSize,
+              logoHoverColor
             }) => {
               const Logo = logo;
               return (
                 <div
                   key={id}
-                  className="group relative -mx-5 flex cursor-pointer gap-5 overflow-hidden rounded-xl px-4 py-6 text-sm transition duration-200 hover:border-white/20 hover:bg-white/4"
+                  className="group relative -mx-5 flex cursor-pointer gap-5 overflow-hidden rounded-xl px-5.5 py-6 text-sm transition duration-200 hover:border-white/20 hover:bg-white/4"
                 >
-                  <div className="flex size-9.5 shrink-0 items-center justify-center rounded-lg bg-[#0F0F11] transition-colors duration-200">
-                    <Logo className="size-5 text-white/80 transition-colors duration-200 group-hover:text-[#4357E0]" />
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-[#0F0F11] text-white/80 transition-colors duration-200">
+                    <Logo
+                      className={`${logoSize ?? 'size-5'} transition-colors duration-200 group-hover:text-(--logo-hover)`}
+
+                      style={
+                        { '--logo-hover': logoHoverColor } as CSSProperties
+                      }
+                    />
                   </div>
                   <div className="flex w-full flex-col">
                     <div className="flex w-full items-start justify-between gap-4">

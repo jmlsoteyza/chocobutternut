@@ -9,8 +9,11 @@ interface ExperienceItem {
   workType: string;
   location: string;
   description: string;
-  logo: ComponentType<SVGProps<SVGSVGElement>>;
   skills: string[];
+  // logo
+  logo: ComponentType<SVGProps<SVGSVGElement>>;
+  logoSize?: string;
+  logoHoverColor?: string;
 }
 
 export const experienceData: ExperienceItem[] = [
@@ -24,8 +27,9 @@ export const experienceData: ExperienceItem[] = [
     link: 'trueroas.com',
     description:
       'Oversaw the UI/UX of TrueRoas web application as a developer, resolving user experience bugs, designing intuitive interfaces, and turning design discussions into functional features, while using Hotjar to fix website issues (including unusual errors and mobile user challenges), Firebase and BigQuery to analyze data and improve app performance, and building an SEO-friendly system to boost search visibility.',
+    skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS'],
     logo: HouseOfInasalLogo,
-    skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS']
+    logoSize: 'size-6'
   },
   {
     id: 2,
@@ -37,14 +41,15 @@ export const experienceData: ExperienceItem[] = [
     link: 'trueroas.com',
     description:
       'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work. I usually focus on system design first, then translate those architectural decisions into clean code.',
-    logo: TrueRoasLogo,
     skills: [
       'Next.js',
       'Material UI',
       'Cloud Firestore',
       'Google BigQuery',
       '3+ more'
-    ]
+    ],
+    logo: TrueRoasLogo,
+    logoHoverColor: '#4357E0'
   },
   {
     id: 3,
@@ -56,8 +61,8 @@ export const experienceData: ExperienceItem[] = [
     link: 'www.com',
     description:
       'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work. I usually focus on system design first, then translate those architectural decisions into clean code.',
-    logo: AnteriorLogo,
-    skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more']
+    skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more'],
+    logo: AnteriorLogo
   }
 ];
 
@@ -138,36 +143,35 @@ export function AnteriorLogo(props: SVGProps<SVGSVGElement>) {
       {...props}
     >
       <defs>
-        {/* Gradients */}
         <linearGradient id="b" x1="35%" y1="5%" x2="70%" y2="85%">
-          <stop offset="0%" stopColor="#a6a8ab" />
-          <stop offset="50%" stopColor="#9a9c9f" />
-          <stop offset="100%" stopColor="#c8cacd" />
+          <stop offset="0%" stopColor="currentColor" stopOpacity={0.8} />
+          <stop offset="50%" stopColor="currentColor" stopOpacity={0.7} />
+          <stop offset="100%" stopColor="currentColor" />
         </linearGradient>
 
         <linearGradient id="c" x1="20%" y1="60%" x2="65%" y2="30%">
-          <stop offset="0%" stopColor="#76787b" stopOpacity=".65" />
-          <stop offset="100%" stopColor="#a6a8ab" stopOpacity="0" />
+          <stop offset="0%" stopColor="#000" stopOpacity={0.3} />
+          <stop offset="100%" stopColor="#000" stopOpacity={0} />
         </linearGradient>
 
         <linearGradient id="e" x1="15%" y1="50%" x2="90%" y2="80%">
-          <stop offset="0%" stopColor="#b8babc" />
-          <stop offset="45%" stopColor="#acaeb0" />
-          <stop offset="100%" stopColor="#939598" />
-        </linearGradient>
-
-        <linearGradient id="g" x1="5%" y1="85%" x2="85%" y2="85%">
-          <stop offset="0%" stopColor="#6d6e71" />
-          <stop offset="40%" stopColor="#8e9093" />
-          <stop offset="75%" stopColor="#acaeb0" />
-          <stop offset="100%" stopColor="#939598" />
+          <stop offset="0%" stopColor="currentColor" stopOpacity={0.75} />
+          <stop offset="45%" stopColor="currentColor" stopOpacity={0.65} />
+          <stop offset="100%" stopColor="currentColor" stopOpacity={0.5} />
         </linearGradient>
 
         <linearGradient id="f" x1="10%" y1="75%" x2="90%" y2="85%">
-          <stop offset="0%" stopColor="#a7a9ac" />
-          <stop offset="35%" stopColor="#dcdee0" />
-          <stop offset="65%" stopColor="#c2c4c6" />
-          <stop offset="100%" stopColor="#9d9fa2" />
+          <stop offset="0%" stopColor="currentColor" stopOpacity={0.85} />
+          <stop offset="35%" stopColor="currentColor" />
+          <stop offset="65%" stopColor="currentColor" stopOpacity={0.95} />
+          <stop offset="100%" stopColor="currentColor" stopOpacity={0.85} />
+        </linearGradient>
+
+        <linearGradient id="g" x1="5%" y1="85%" x2="85%" y2="85%">
+          <stop offset="0%" stopColor="#000" stopOpacity={0.5} />
+          <stop offset="40%" stopColor="#000" stopOpacity={0.35} />
+          <stop offset="75%" stopColor="#000" stopOpacity={0.15} />
+          <stop offset="100%" stopColor="#000" stopOpacity={0.3} />
         </linearGradient>
 
         {/* Clip paths */}
