@@ -103,7 +103,7 @@ export function HouseOfInasalLogo(props: SVGProps<SVGSVGElement>) {
         </mask>
       </defs>
       <circle cx="264" cy="322" r="99" fill="white" />
-      <g fill="#CFCFCF" mask="url(#house-cutout)">
+      <g fill="white" mask="url(#house-cutout)">
         <rect x="136" y="102" width="47" height="17" rx="5" />
         <path d="M137 125 H183 V188 H137 Z" />
         <rect x="339" y="125" width="65" height="16" rx="5" />
