@@ -61,7 +61,7 @@ export const experienceData: ExperienceItem[] = [
     role: 'Frontend Engineer Intern',
     link: 'www.com',
     description:
-      'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work. I usually focus on system design first, then translate those architectural decisions into clean code.',
+      "Joined Anteriore, helping maintain and improve the company's web application by building new features, fixing bugs, and refining the user experience. Modernized a legacy Next.js JavaScript codebase by migrating it to TypeScript, updating deprecated libraries, and resolving TypeScript and Redux issues to ensure reliable builds and deployments. Refactored components and application logic to improve code structure, readability, maintainability, and accessibility.",
     skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more'],
     logo: AnteriorLogo,
     logoHoverColor: '#fff'
