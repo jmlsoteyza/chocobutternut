@@ -1,5 +1,5 @@
 import Certifications from '@/components/certifications';
-import Experience from '@/components/experience/experience';
+import ExperienceSection from '@/components/experience/experienceSection';
 import Hero from '@/components/hero';
 import Process from '@/components/process';
 import Projects from '@/components/projects';
@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-col gap-32 px-10 pt-28">
       <Hero />
-      <Experience />
+      <ExperienceSection />
       <Projects />
       <Services />
       <Process />

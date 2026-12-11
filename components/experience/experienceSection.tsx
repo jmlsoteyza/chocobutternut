@@ -2,7 +2,7 @@ import { ArrowUpRight, ChevronRight } from 'lucide-react';
 import { experienceData } from './experienceData';
 import { CSSProperties } from 'react';
 
-export default function Experience() {
+export default function ExperienceSection() {
   return (
     <section>
       <div className="flex w-full flex-col">
