@@ -20,13 +20,13 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 1,
     company: 'House Of Inasal',
-    year: 'Mar 2026 - Feb 2026',
+    year: 'Jan 2026 - March 2026',
     workType: 'Remote',
     location: 'Dubai, United Arab Emirates',
-    role: 'Fullstack Engineer',
+    role: 'Frontend Engineer',
     link: 'trueroas.com',
     description:
-      'Oversaw the UI/UX of TrueRoas web application as a developer, resolving user experience bugs, designing intuitive interfaces, and turning design discussions into functional features, while using Hotjar to fix website issues (including unusual errors and mobile user challenges), Firebase and BigQuery to analyze data and improve app performance, and building an SEO-friendly system to boost search visibility.',
+      'Contracted to build the official website for House Of Inasal, a home for its menu, promotions and brand that is easy for local searchers to find. I designed the interface and design system, built it with Next.js and Tailwind CSS, and set up technical SEO (metadata, sitemaps, structured data, local SEO, image and page-speed optimization), tracked through Search Console and Vercel Analytics.',
     skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS'],
     logo: HouseOfInasalLogo,
     logoHoverColor: '#27272A',
@@ -41,7 +41,7 @@ export const experienceData: ExperienceItem[] = [
     role: 'Fullstack Engineer',
     link: 'trueroas.com',
     description:
-      'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work. I usually focus on system design first, then translate those architectural decisions into clean code.',
+      'Oversaw the UI/UX of TrueRoas web application as a developer, resolving user experience bugs, designing intuitive interfaces, and turning design discussions into functional features, while using Hotjar to fix website issues (including unusual errors and mobile user challenges), Firebase and BigQuery to analyze data and improve app performance, and building an SEO-friendly system to boost search visibility.',
     skills: [
       'Next.js',
       'Material UI',
