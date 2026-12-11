@@ -41,7 +41,7 @@ export const experienceData: ExperienceItem[] = [
     role: 'Fullstack Engineer',
     link: 'trueroas.com',
     description:
-      'Oversaw the UI/UX of TrueRoas web application as a developer, resolving user experience bugs, designing intuitive interfaces, and turning design discussions into functional features, while using Hotjar to fix website issues (including unusual errors and mobile user challenges), Firebase and BigQuery to analyze data and improve app performance, and building an SEO-friendly system to boost search visibility.',
+      'Joined TrueRoas, an ad-tracking and revenue analytics platform for e-commerce businesses, as a full-time engineer. helping shape UI/UX decisions with the design team and fixing usability issues, contributing to 30% company growth as more users subscribed. Set up secure login and sign-up pages, tailored onboarding for Shopify, Facebook and custom stores, and built part of the Firebase-to-BigQuery pipeline, fixing ad-tracking errors so the numbers matched the real data and loaded faster. Also handled SEO (metadata, sitemaps, page speed).',
     skills: [
       'Next.js',
       'Material UI',
@@ -55,7 +55,7 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 3,
     company: 'Anterior',
-    year: 'Jan 2024 - Mar 2026',
+    year: 'Jan 2024 - Jan 2026',
     workType: 'Remote',
     location: 'Manila, Philippines',
     role: 'Frontend Engineer Intern',
