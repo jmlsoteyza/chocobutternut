@@ -150,25 +150,21 @@ export function AnteriorLogo(props: SVGProps<SVGSVGElement>) {
           <stop offset="50%" stopColor="currentColor" />
           <stop offset="100%" stopColor="currentColor" />
         </linearGradient>
-
         <linearGradient id="c" x1="20%" y1="60%" x2="65%" y2="30%">
           <stop offset="0%" stopColor="#000" stopOpacity={0.3} />
           <stop offset="100%" stopColor="#000" stopOpacity={0} />
         </linearGradient>
-
         <linearGradient id="e" x1="15%" y1="50%" x2="90%" y2="80%">
           <stop offset="0%" stopColor="currentColor" stopOpacity={0.75} />
           <stop offset="45%" stopColor="currentColor" stopOpacity={0.65} />
           <stop offset="100%" stopColor="currentColor" stopOpacity={0.5} />
         </linearGradient>
-
         <linearGradient id="f" x1="10%" y1="75%" x2="90%" y2="85%">
           <stop offset="0%" stopColor="currentColor" />
           <stop offset="35%" stopColor="currentColor" />
           <stop offset="65%" stopColor="currentColor" />
           <stop offset="100%" stopColor="currentColor" />
         </linearGradient>
-
         <linearGradient id="g" x1="5%" y1="85%" x2="85%" y2="85%">
           <stop offset="0%" stopColor="#000" stopOpacity={0.5} />
           <stop offset="40%" stopColor="#000" stopOpacity={0.35} />
@@ -180,7 +176,6 @@ export function AnteriorLogo(props: SVGProps<SVGSVGElement>) {
         <clipPath id="a">
           <path d="M465 55c18-27 53-27 70 1l201 369c20 37-14 78-54 62L372 365c-32-13-43-53-25-83Z" />
         </clipPath>
-
         <clipPath id="d">
           <path d="M248 492c24-44 78-61 125-43l392 150c43 16 79 49 99 90l131 246c16 31-6 68-41 68H825c-33 0-65-13-89-35L570 818c-68-62-176-42-217 41l-51 99c-15 28-44 45-75 45H52c-32 0-52-35-37-63Z" />
         </clipPath>

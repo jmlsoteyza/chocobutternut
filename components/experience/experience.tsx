@@ -40,11 +40,11 @@ export default function Experience() {
               return (
                 <div
                   key={id}
-                  className="group relative -mx-5 flex cursor-pointer gap-5 overflow-hidden rounded-xl px-5.5 py-6 text-sm transition duration-200 hover:border-white/20 hover:bg-white/4"
+                  className="group relative -mx-5 flex cursor-pointer gap-5 overflow-hidden rounded-xl px-5.5 py-6 text-sm transition-colors duration-300 ease-out hover:border-white/20 hover:bg-white/4"
                 >
                   <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-[#0F0F11]">
                     <Logo
-                      className={`${logoSize ?? 'size-5'} text-white/80 transition-colors duration-200 ease-in-out group-hover:text-(--logo-hover)`}
+                      className={`${logoSize ?? 'size-5'} text-white/80 transition-colors duration-300 ease-out group-hover:text-(--logo-hover)`}
                       style={
                         { '--logo-hover': logoHoverColor } as CSSProperties
                       }
@@ -61,7 +61,7 @@ export default function Experience() {
                             size={16}
                             strokeWidth={2}
                             color="white"
-                            className="transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1"
+                            className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
                           />
                         </div>
                         <p className="font-medium text-white/80">{company}</p>
