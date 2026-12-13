@@ -41,7 +41,7 @@ export const experienceData: ExperienceItem[] = [
     role: 'Fullstack Engineer',
     link: 'trueroas.com',
     description:
-      'Joined TrueRoas, an ad-tracking and revenue analytics platform for e-commerce businesses, as a full-time engineer. helping shape UI/UX decisions with the design team and fixing usability issues, contributing to 30% company growth as more users subscribed. Set up secure login and sign-up pages, tailored onboarding for Shopify, Facebook and custom stores, and built part of the Firebase-to-BigQuery pipeline, fixing ad-tracking errors so the numbers matched the real data and loaded faster. Also handled SEO (metadata, sitemaps, page speed).',
+      'Joined TrueRoas, an ad-tracking and revenue analytics platform for e-commerce businesses, as a full-time engineer. helping shape UI/UX decisions with the design team and fixing usability issues, contributing to 30% company growth as more users subscribed and built part of the Firebase-to-BigQuery pipeline, fixing ad-tracking errors so the numbers matched the real data and loaded faster.',
     skills: [
       'Next.js',
       'Material UI',
@@ -55,13 +55,13 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 3,
     company: 'Anterior',
-    year: 'Jan 2024 - Jan 2026',
+    year: 'July 2022 - Sep 2022',
     workType: 'Remote',
     location: 'Manila, Philippines',
     role: 'Frontend Engineer Intern',
     link: 'www.com',
     description:
-      "Joined Anteriore, helping maintain and improve the company's web application by building new features, fixing bugs, and refining the user experience. Modernized a legacy Next.js JavaScript codebase by migrating it to TypeScript, updating deprecated libraries, and resolving TypeScript and Redux issues to ensure reliable builds and deployments. Refactored components and application logic to improve code structure, readability, maintainability, and accessibility.",
+      "Joined Anteriore, helping maintain and improve the company's web application by building new features, fixing bugs, and refining the user experience. Modernized a legacy Next.js JavaScript codebase by migrating it to TypeScript, updating deprecated libraries, and resolving TypeScript and Redux issues to ensure reliable builds and deployments.",
     skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more'],
     logo: AnteriorLogo,
     logoHoverColor: '#fff'
