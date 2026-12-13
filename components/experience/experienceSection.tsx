@@ -13,13 +13,15 @@ export default function ExperienceSection() {
               My work history.
             </h1>
           </div>
-          <span className="group hover:text-text-highlight inline-flex cursor-pointer items-center gap-0.5 text-[13px] font-medium tracking-[0.1] transition-colors duration-200">
-            VIEW EXPERIENCE
-            <ChevronRight
-              size={15.5}
-              className="transition-transform duration-200 group-hover:translate-x-1"
-            />
-          </span>
+          <a className="flex justify-center" href="experience">
+            <span className="group hover:text-text-highlight inline-flex cursor-pointer items-center gap-0.5 text-[13px] font-medium tracking-[0.1] transition-colors duration-200">
+              VIEW EXPERIENCE
+              <ChevronRight
+                size={15.5}
+                className="transition-transform duration-200 group-hover:translate-x-1"
+              />
+            </span>
+          </a>
         </div>
         <div className="flex flex-col gap-4 pt-6">
           {experienceData.map(
