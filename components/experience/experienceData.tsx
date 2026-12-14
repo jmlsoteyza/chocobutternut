@@ -37,7 +37,7 @@ export const experienceData: ExperienceItem[] = [
   {
     id: 2,
     company: 'TrueRoas',
-    year: 'Jan 2024 - Mar 2026',
+    year: 'Nov 2023 - Dec 2025',
     workType: 'Remote',
     location: 'Stockholm, Sweden',
     role: 'Fullstack Engineer',
