@@ -20,14 +20,21 @@ export default function Experience() {
             description,
             skills,
             logo,
-            logoSize
+            logoSizeExperience,
+            logoHoverColor
           }) => {
             const Logo = logo;
             return (
               <div key={id} className="group flex gap-5">
                 <div className="flex flex-col items-center">
-                  <div className="flex size-10 shrink-0 items-center justify-center rounded-lg border border-white/50 bg-[#0F0F11]">
-                    <Logo className={`${logoSize ?? 'size-5'}`} />
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-lg border border-white/5 bg-[#0F0F11]">
+                    <Logo
+                      className={`${logoSizeExperience ?? 'size-5'}`}
+                      style={{
+                        // logoHoverColor uses its color.
+                        color: logoHoverColor
+                      }}
+                    />
                   </div>
                   <div className="my-2 w-px flex-1 bg-white/10" />
                 </div>

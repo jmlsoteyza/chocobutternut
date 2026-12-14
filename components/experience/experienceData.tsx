@@ -14,6 +14,7 @@ interface ExperienceItem {
   logo: ComponentType<SVGProps<SVGSVGElement>>;
   logoSize?: string;
   logoHoverColor?: string;
+  logoSizeExperience?: string;
 }
 
 export const experienceData: ExperienceItem[] = [
@@ -30,7 +31,8 @@ export const experienceData: ExperienceItem[] = [
     skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS'],
     logo: HouseOfInasalLogo,
     logoHoverColor: '#27272A',
-    logoSize: 'size-6.5'
+    logoSize: 'size-6.5',
+    logoSizeExperience: 'size-6'
   },
   {
     id: 2,
