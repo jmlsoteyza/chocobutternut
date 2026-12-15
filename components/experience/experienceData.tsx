@@ -9,6 +9,7 @@ interface ExperienceItem {
   workType: string;
   location: string;
   description: string;
+  highlights: string[];
   skills: string[];
   // logo
   logo: ComponentType<SVGProps<SVGSVGElement>>;
@@ -28,6 +29,13 @@ export const experienceData: ExperienceItem[] = [
     link: 'trueroas.com',
     description:
       'Contracted to build the official website for House Of Inasal, a home for its menu, promotions and brand that is easy for local searchers to find. I designed the interface and design system, built it with Next.js and Tailwind CSS, and set up technical SEO (metadata, sitemaps, structured data, local SEO, image and page-speed optimization), tracked through Search Console and Vercel Analytics.',
+    highlights: [
+      'Designed and developed the official website for a UAE-based Filipino restaurant, showcasing its menu, promotions, and brand through a responsive, user-friendly experience on both mobile and desktop. Built with Next.js and Tailwind CSS for a fast, maintainable, and consistent interface.',
+      'Implemented on-page and technical SEO, including metadata, a sitemap, robots.txt, and semantic HTML, so search engines can properly crawl and index the site.',
+      'Configured and managed Google Search Console to monitor search performance, track indexing status, and catch crawl issues early, keeping the site visible in search results.',
+      'Integrated Vercel Analytics to track website traffic and understand how visitors interact with the site.',
+      'Improved page speed and user experience through image optimization, lazy loading, and other modern web performance practices.'
+    ],
     skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS'],
     logo: HouseOfInasalLogo,
     logoHoverColor: '#27272A',
@@ -44,6 +52,16 @@ export const experienceData: ExperienceItem[] = [
     link: 'trueroas.com',
     description:
       'Joined TrueRoas, an ad-tracking and revenue analytics platform for e-commerce businesses, as a full-time engineer. helping shape UI/UX decisions with the design team and fixing usability issues, contributing to 30% company growth as more users subscribed and built part of the Firebase-to-BigQuery pipeline, fixing ad-tracking errors so the numbers matched the real data and loaded faster.',
+    highlights: [
+      'Worked closely with the design team and was a key voice in UI/UX decisions, including the mobile version of the web app, so the experience stayed consistent and usable across devices.',
+      'Improved spacing, readability, and overall ease of use early in my tenure, making the app cleaner and simpler to navigate for new and existing users. Following these improvements, the company saw a 30% reduction in churn over the next few months.',
+      'Used Hotjar (session recordings and heatmaps) to identify the root causes of UI/UX bugs and understand where users got stuck, especially in the login and sign-up flows. Turned those findings into targeted fixes, reducing friction at the points where users were most likely to drop off.',
+      'Set up and maintained the login and sign-up pages, including proper URL configuration and security practices, so account access was both smooth and secure.',
+      'Onboarded new customers with different setups and needs, including Shopify stores, Facebook-based accounts, and custom stores. Made frontend and UI changes tailored to each customer type, so every customer got an onboarding flow and interface that fit how they actually run their business.',
+      'Diagnosed and fixed incorrect calculations in individual ad tracking, traced back to data issues in Firebase, restoring accurate performance numbers customers rely on for ad decisions.',
+      'Engineered part of the data pipeline that syncs Firebase data to BigQuery for analytics, which improved data load performance in the web app.',
+      'Set up SEO for the web app and kept improving it, increasing visibility in search results across browsers and search engines (Chrome, Safari, and others) to support marketing and bring in more organic traffic.'
+    ],
     skills: [
       'Next.js',
       'Material UI',
@@ -64,6 +82,13 @@ export const experienceData: ExperienceItem[] = [
     link: 'www.com',
     description:
       "Joined Anteriore, helping maintain and improve the company's web application by building new features, fixing bugs, and refining the user experience. Modernized a legacy Next.js JavaScript codebase by migrating it to TypeScript, updating deprecated libraries, and resolving TypeScript and Redux issues to ensure reliable builds and deployments.",
+    highlights: [
+      'Maintained the company website by adding new features and keeping the user experience stable and bug-free.',
+      'Migrated the legacy Next.js JavaScript codebase to the latest version of Next.js with TypeScript, improving type safety, maintainability, and functionality.',
+      'Debugged errors caused by deprecated library versions, upgraded them to current releases, and optimized performance along the way.',
+      'Fixed TypeScript and Redux errors that were blocking deployment, ensuring successful builds and a more reliable, accessible site.',
+      'Refactored the codebase to improve structure, readability, and maintainability, making it easier for the team to build on.'
+    ],
     skills: ['Next.js', 'Sass', 'TypeScript', 'Redux', '2+ more'],
     logo: AnteriorLogo,
     logoHoverColor: '#fff'

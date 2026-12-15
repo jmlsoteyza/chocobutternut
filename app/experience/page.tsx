@@ -17,7 +17,7 @@ export default function Experience() {
             location,
             workType,
             year,
-            description,
+            highlights,
             skills,
             logo,
             logoSizeExperience,
@@ -27,7 +27,7 @@ export default function Experience() {
             return (
               <div key={id} className="group flex gap-5">
                 <div className="flex flex-col items-center">
-                  <div className="flex size-10 shrink-0 items-center justify-center rounded-lg border border-white/5 bg-[#0F0F11]">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-lg border border-white/4 bg-[#0F0F11]">
                     <Logo
                       className={`${logoSizeExperience ?? 'size-5'}`}
                       style={{
@@ -61,10 +61,16 @@ export default function Experience() {
 
                     <span className="shrink-0 text-[13px]">{year}</span>
                   </div>
-
-                  <p className="text-text-primary pt-4 text-[14.5px] leading-5.5">
-                    {description}
-                  </p>
+                  <div className="flex flex-col gap-2.5 pt-4">
+                    {highlights.map((item, index) => (
+                      <p
+                        key={index}
+                        className="text-text-primary text-[14.5px] "
+                      >
+                        {item}
+                      </p>
+                    ))}
+                  </div>
 
                   <div className="flex flex-row flex-wrap gap-2 pt-5 text-xs">
                     {skills.map((skill) => (
