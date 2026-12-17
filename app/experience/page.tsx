@@ -20,7 +20,7 @@ export default function Experience() {
             highlights,
             skills,
             logo,
-            logoSizeExperience,
+            logoSize,
             logoHoverColor
           }) => {
             const Logo = logo;
@@ -29,7 +29,7 @@ export default function Experience() {
                 <div className="flex flex-col items-center">
                   <div className="flex size-10 shrink-0 items-center justify-center rounded-lg border border-white/4 bg-[#0F0F11]">
                     <Logo
-                      className={`${logoSizeExperience ?? 'size-5'}`}
+                      className={`${logoSize ?? 'size-5'}`}
                       style={{
                         // logoHoverColor uses its color.
                         color: logoHoverColor
@@ -65,7 +65,7 @@ export default function Experience() {
                     {highlights.map((item, index) => (
                       <p
                         key={index}
-                        className="text-text-primary text-[14.5px] "
+                        className="text-text-primary text-[14.5px]"
                       >
                         {item}
                       </p>

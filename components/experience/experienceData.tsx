@@ -39,8 +39,7 @@ export const experienceData: ExperienceItem[] = [
     skills: ['React', 'Next.js', 'UI UX', 'Tailwind CSS'],
     logo: HouseOfInasalLogo,
     logoHoverColor: '#27272A',
-    logoSize: 'size-6.5',
-    logoSizeExperience: 'size-6'
+    logoSize: 'size-6'
   },
   {
     id: 2,
