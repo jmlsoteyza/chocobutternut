@@ -60,7 +60,7 @@ export default function Hero() {
         <div className="inline-flex flex-col gap-2.5 pt-4">
           <div>
             <span className="text-text-heading text-2xl font-bold tracking-tight">
-              Jom Oteyza
+              Jom Luis Oteyza
             </span>
           </div>
 
