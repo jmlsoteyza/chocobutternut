@@ -1,6 +1,6 @@
 import Certifications from '@/components/certifications';
 import ExperienceSection from '@/components/experience/experienceSection';
-import Hero from '@/components/hero';
+import Hero from '@/components/hero/hero';
 import Process from '@/components/process';
 import Projects from '@/components/projects';
 import Services from '@/components/services';

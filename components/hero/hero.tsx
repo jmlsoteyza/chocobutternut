@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { ArrowUpRight, ChevronRight } from 'lucide-react';
-import HoverImageWord from './hero/hoverImage';
+import HoverImageWord from './hoverImage';
 
 interface TextIconsItems {
   name: string;
@@ -195,28 +195,7 @@ export default function Hero() {
             gym, or on a trip with friends.
           </p>
         </div>
-        {/* <a
-          href="mailto:your-email@example.com"
-          className="group mt-6 inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2.5 text-[15px] font-medium text-[#111]"
-        >
-          <span>Let's get in touch!</span>
 
-          <ArrowUpRight
-            size={18}
-            className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-          />
-        </a> */}
-        {/* <a
-          href="mailto:your-email@example.com"
-          className="group mt-6 inline-flex items-center gap-2 rounded-lg border border-white/20 bg-[#111] px-3.5 py-2.5 text-[15px] text-[#fff]"
-        >
-          <span>Let's get in touch!</span>
-
-          <ArrowUpRight
-            size={18}
-            className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-          />
-        </a> */}
         <a
           href="contact"
           className="group text-text-primary hover:text-text-highlight focus-visible:text-text-highlight mt-6 flex w-fit flex-row items-center gap-1 transition-colors duration-300 motion-reduce:transition-none"
