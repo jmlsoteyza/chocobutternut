@@ -6,8 +6,7 @@ export default function Experience() {
       <section className="mx-auto w-full max-w-3xl px-10 pt-16">
         <h3 className="text-text-heading pb-4 text-xl">Experience</h3>
         <p className="pb-12 text-sm font-medium">
-          These are all the certificates that I accumulate throughout my career
-          and schools.
+          Where I've worked and what I've built along the way.
         </p>
         {experienceData.map(
           ({
@@ -36,7 +35,7 @@ export default function Experience() {
                       }}
                     />
                   </div>
-                  <div className="my-2 w-px flex-1 bg-white/10" />
+                  <div className="my-2 w-px flex-1 bg-linear-to-b from-white/20 to-white/5 group-last:hidden" />
                 </div>
 
                 <div className="flex w-full flex-col pb-12 group-last:pb-0">
@@ -61,22 +60,22 @@ export default function Experience() {
 
                     <span className="shrink-0 text-[13px]">{year}</span>
                   </div>
-                  <div className="flex flex-col gap-2.5 pt-4">
+                  <ul className="flex flex-col gap-2.5 pt-4">
                     {highlights.map((item, index) => (
-                      <p
+                      <li
                         key={index}
                         className="text-text-primary text-[14.5px]"
                       >
                         {item}
-                      </p>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
 
                   <div className="flex flex-row flex-wrap gap-2 pt-5 text-xs">
                     {skills.map((skill) => (
                       <span
                         key={skill}
-                        className="rounded-md border border-[#27272B] bg-[#0C0C0F] px-4.5 py-1.5 text-[13px] leading-tight font-medium text-white/80"
+                        className="text-text-highlight rounded-md border border-[#27272B] bg-[#0C0C0F] px-4.5 py-1.5 text-[13px] leading-tight font-medium"
                       >
                         {skill}
                       </span>
