@@ -60,7 +60,7 @@ export default function Experience() {
 
                     <span className="shrink-0 text-[13px]">{year}</span>
                   </div>
-                  <ul className="flex flex-col gap-2.5 pt-4">
+                  <ul className="flex flex-col gap-2 pt-4">
                     {highlights.map((item, index) => (
                       <li
                         key={index}

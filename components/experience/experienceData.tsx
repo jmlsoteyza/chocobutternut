@@ -32,34 +32,42 @@ export const experienceData: ExperienceItem[] = [
     highlights: [
       <>
         Designed and developed the official website for a{' '}
-        <span className="text-text-highlight">
+        <span className="text-text-highlight font-medium">
           UAE-based Filipino restaurant
         </span>
         , showcasing its menu, promotions, and brand through a responsive,
         user-friendly experience on both mobile and desktop. Built with{' '}
-        <span className="text-text-highlight">Next.js</span> and{' '}
-        <span className="text-text-highlight">Tailwind CSS</span> for a fast,
-        maintainable, and consistent interface.
+        <span className="text-text-highlight font-medium">Next.js</span> and{' '}
+        <span className="text-text-highlight font-medium">Tailwind CSS</span>{' '}
+        for a fast, maintainable, and consistent interface.
       </>,
       <>
         Implemented{' '}
-        <span className="text-text-highlight">on-page and technical SEO</span>,
-        including metadata, a sitemap, robots.txt, and semantic HTML, so search
-        engines can properly crawl and index the site.
+        <span className="text-text-highlight font-medium">
+          on-page and technical SEO
+        </span>
+        , including metadata, a sitemap, robots.txt, and semantic HTML, so
+        search engines can properly crawl and index the site.
       </>,
       <>
         Configured and managed{' '}
-        <span className="text-text-highlight">Google Search Console</span> to
-        monitor search performance, track indexing status, and catch crawl
+        <span className="text-text-highlight font-medium">
+          Google Search Console
+        </span>{' '}
+        to monitor search performance, track indexing status, and catch crawl
         issues early, keeping the site visible in search results.
       </>,
       <>
-        Integrated <span className="text-text-highlight">Vercel Analytics</span>{' '}
+        Integrated{' '}
+        <span className="text-text-highlight font-medium">
+          Vercel Analytics
+        </span>{' '}
         to track website traffic and understand how visitors interact with the
         site.
       </>,
       <>
-        Improved <span className="text-text-highlight">page speed</span> and
+        Improved{' '}
+        <span className="text-text-highlight font-medium">page speed</span> and
         user experience through image optimization, lazy loading, and other
         modern web performance practices.
       </>
@@ -82,58 +90,70 @@ export const experienceData: ExperienceItem[] = [
     highlights: [
       <>
         Worked closely with the design team and was a key voice in{' '}
-        <span className="text-text-highlight">UI/UX decisions</span>, including
-        the mobile version of the web app, so the experience stayed consistent
-        and usable across devices.
+        <span className="text-text-highlight font-medium">UI/UX decisions</span>
+        , including the mobile version of the web app, so the experience stayed
+        consistent and usable across devices.
       </>,
       <>
         Improved spacing, readability, and overall ease of use early in my
         tenure, making the app cleaner and simpler to navigate for new and
         existing users. Following these improvements, the company saw a{' '}
-        <span className="text-text-highlight">30% reduction in churn</span> over
-        the next few months.
+        <span className="text-text-highlight font-medium">
+          30% reduction in churn
+        </span>{' '}
+        over the next few months.
       </>,
       <>
-        Used <span className="text-text-highlight">Hotjar</span> (session
-        recordings and heatmaps) to identify the root causes of UI/UX bugs and
-        understand where users got stuck, especially in the{' '}
-        <span className="text-text-highlight">login and sign-up flows</span>.
-        Turned those findings into targeted fixes, reducing friction at the
+        Used <span className="text-text-highlight font-medium">Hotjar</span>{' '}
+        (session recordings and heatmaps) to identify the root causes of UI/UX
+        bugs and understand where users got stuck, especially in the{' '}
+        <span className="text-text-highlight font-medium">
+          login and sign-up flows
+        </span>
+        . Turned those findings into targeted fixes, reducing friction at the
         points where users were most likely to drop off.
       </>,
       <>
         Set up and maintained the login and sign-up pages, including proper URL
         configuration and{' '}
-        <span className="text-text-highlight">security practices</span>, so
-        account access was both smooth and secure.
+        <span className="text-text-highlight font-medium">
+          security practices
+        </span>
+        , so account access was both smooth and secure.
       </>,
       <>
         Onboarded new customers with different setups and needs, including{' '}
-        <span className="text-text-highlight">Shopify stores</span>,{' '}
-        <span className="text-text-highlight">Facebook-based accounts</span>,
-        and custom stores. Made frontend and UI changes tailored to each
+        <span className="text-text-highlight font-medium">Shopify stores</span>,{' '}
+        <span className="text-text-highlight font-medium">
+          Facebook-based accounts
+        </span>
+        , and custom stores. Made frontend and UI changes tailored to each
         customer type, so every customer got an onboarding flow and interface
         that fit how they actually run their business.
       </>,
       <>
         Diagnosed and fixed incorrect calculations in{' '}
-        <span className="text-text-highlight">individual ad tracking</span>,
-        traced back to data issues in{' '}
-        <span className="text-text-highlight">Firebase</span>, restoring
-        accurate performance numbers customers rely on for ad decisions.
+        <span className="text-text-highlight font-medium">
+          individual ad tracking
+        </span>
+        , traced back to data issues in{' '}
+        <span className="text-text-highlight font-medium">Firebase</span>,
+        restoring accurate performance numbers customers rely on for ad
+        decisions.
       </>,
       <>
         Engineered part of the data pipeline that syncs{' '}
-        <span className="text-text-highlight">Firebase</span> data to{' '}
-        <span className="text-text-highlight">BigQuery</span> for analytics,
-        which improved data load performance in the web app.
+        <span className="text-text-highlight font-medium">Firebase</span> data
+        to <span className="text-text-highlight font-medium">BigQuery</span> for
+        analytics, which improved data load performance in the web app.
       </>,
       <>
-        Set up <span className="text-text-highlight">SEO</span> for the web app
-        and kept improving it, increasing visibility in search results across
-        browsers and search engines (Chrome, Safari, and others) to support
-        marketing and bring in more{' '}
-        <span className="text-text-highlight">organic traffic</span>.
+        Set up <span className="text-text-highlight font-medium">SEO</span> for
+        the web app and kept improving it, increasing visibility in search
+        results across browsers and search engines (Chrome, Safari, and others)
+        to support marketing and bring in more{' '}
+        <span className="text-text-highlight font-medium">organic traffic</span>
+        .
       </>
     ],
     skills: [
@@ -159,31 +179,37 @@ export const experienceData: ExperienceItem[] = [
     highlights: [
       <>
         Maintained the company website by adding{' '}
-        <span className="text-text-highlight">new features</span> and keeping
-        the user experience stable and bug-free.
+        <span className="text-text-highlight font-medium">new features</span>{' '}
+        and keeping the user experience stable and bug-free.
       </>,
       <>
         Migrated the legacy Next.js JavaScript codebase to the{' '}
-        <span className="text-text-highlight">
+        <span className="text-text-highlight font-medium">
           latest version of Next.js with TypeScript
         </span>
         , improving type safety, maintainability, and functionality.
       </>,
       <>
         Debugged errors caused by{' '}
-        <span className="text-text-highlight">deprecated library versions</span>
+        <span className="text-text-highlight font-medium">
+          deprecated library versions
+        </span>
         , upgraded them to current releases, and optimized performance along the
         way.
       </>,
       <>
         Fixed{' '}
-        <span className="text-text-highlight">TypeScript and Redux errors</span>{' '}
+        <span className="text-text-highlight font-medium">
+          TypeScript and Redux errors
+        </span>{' '}
         that were blocking deployment, ensuring successful builds and a more
         reliable, accessible site.
       </>,
       <>
-        <span className="text-text-highlight">Refactored the codebase</span> to
-        improve structure, readability, and maintainability, making it easier
+        <span className="text-text-highlight font-medium">
+          Refactored the codebase
+        </span>{' '}
+        to improve structure, readability, and maintainability, making it easier
         for the team to build on.
       </>
     ],
