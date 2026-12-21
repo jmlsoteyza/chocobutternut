@@ -197,18 +197,18 @@ export default function Hero() {
         </div>
 
         <a
-          href="contact"
-          className="group text-text-primary hover:text-text-highlight focus-visible:text-text-highlight mt-6 flex w-fit flex-row items-center gap-1 transition-colors duration-300 motion-reduce:transition-none"
+          href="#contact"
+          className="group text-text-primary hover:text-text-highlight focus-visible:text-text-highlight mt-6 flex w-fit flex-row items-center gap-1 uppercase transition-colors duration-300"
         >
-          <span className="text-text-highlight relative pb-0.5 text-[15px] font-medium tracking-tight uppercase">
-            Let&rsquo;s get in touch
+          {/* text-text-highlight relative pb-0.5 text-[15px] font-medium tracking-tight uppercase */}
+          <span className="text-text-highlight relative pb-1 text-[15px] font-medium tracking-tight uppercase">
+            Let&apos;s get in touch
             <span className="bg-border-line absolute inset-x-0 bottom-0 h-px" />
-            <span className="absolute inset-x-0 bottom-0 h-px origin-left scale-x-[0.4] bg-white transition-transform duration-300 group-hover:scale-x-100 group-focus-visible:scale-x-50 motion-reduce:transition-none" />
+            <span className="absolute inset-x-0 bottom-0 h-px origin-left scale-x-[0.4] rounded-2xl bg-white transition-transform duration-300 group-hover:scale-x-100 group-focus-visible:scale-x-50" />
           </span>
           <ChevronRight
-            strokeWidth={2}
             size={19}
-            className="mb-1 transition-transform duration-300 group-hover:translate-x-1 group-focus-visible:translate-x-1 motion-reduce:transition-none"
+            className="transition-transform duration-300 group-hover:translate-x-1 group-focus-visible:translate-x-1"
           />
         </a>
       </div>
