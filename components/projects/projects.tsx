@@ -1,41 +1,7 @@
 import { ArrowUpRight, ChevronRight } from 'lucide-react';
+import Image from 'next/image';
 import { FiGithub } from 'react-icons/fi';
-
-interface ProjectItem {
-  id: number;
-  title: string;
-  image: string;
-  description: string;
-  skills: string[];
-  pageLink: string;
-  caseStudyLink: string;
-  githubLink: string;
-}
-
-const projectItems: ProjectItem[] = [
-  {
-    id: 1,
-    title: 'TrueRoas Landing Page',
-    image: 'Image first',
-    description:
-      'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work.',
-    skills: ['React', 'Nextjs', 'TypeScript'],
-    pageLink: 'this is a page link to whole card',
-    caseStudyLink: 'link',
-    githubLink: 'links'
-  },
-  {
-    id: 2,
-    title: 'TrueRoas Landing Page',
-    image: 'Image first',
-    description:
-      'Sup, I’m Jom! a frontend engineer who enjoys building great websites and web apps, with a care for craftsmanship and the quality of my work.',
-    skills: ['React', 'Nextjs', 'TypeScript'],
-    pageLink: 'this is a page link to whole card',
-    caseStudyLink: 'link',
-    githubLink: 'links'
-  }
-];
+import { projectItems } from './projectsData';
 
 export default function Projects() {
   return (
@@ -61,6 +27,9 @@ export default function Projects() {
             key={project.id}
             className="relative flex w-full cursor-pointer flex-row gap-8 rounded-lg border border-transparent px-6 py-4 text-sm [background:linear-gradient(#0c0c0f,#0c0c0f)_padding-box,linear-gradient(160deg,rgba(255,255,255,0.2),rgba(255,255,255,0.03)_40%)_border-box] before:pointer-events-none before:absolute before:-inset-px before:rounded-[inherit] before:[mask-image:linear-gradient(#000_0_0),linear-gradient(#000_0_0)] before:[mask-composite:exclude] before:[mask-clip:content-box,border-box] before:p-px before:opacity-0 before:transition-opacity before:duration-300 before:[background:linear-gradient(160deg,rgba(255,255,255,0.5),rgba(255,255,255,0.1)_45%)] hover:before:opacity-100"
           >
+            {/* <div>
+              <Image />
+            </div> */}
             <div className="h-20 w-32 max-w-32 shrink-0 rounded-md bg-green-100"></div>
             <div className="inline-flex flex-col">
               <span className="text-base font-medium text-gray-50">

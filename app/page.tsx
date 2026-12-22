@@ -2,7 +2,7 @@ import Certifications from '@/components/certifications';
 import ExperienceSection from '@/components/experience/experienceSection';
 import Hero from '@/components/hero/hero';
 import Process from '@/components/process';
-import Projects from '@/components/projects';
+import Projects from '@/components/projects/projects';
 import Services from '@/components/services';
 import Stacks from '@/components/stacks';
 
