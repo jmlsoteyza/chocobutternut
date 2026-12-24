@@ -27,13 +27,14 @@ export default function Projects() {
             key={project.id}
             className="relative flex w-full cursor-pointer flex-row gap-8 rounded-lg border border-transparent px-6 py-4 text-sm [background:linear-gradient(#0c0c0f,#0c0c0f)_padding-box,linear-gradient(160deg,rgba(255,255,255,0.2),rgba(255,255,255,0.03)_40%)_border-box] before:pointer-events-none before:absolute before:-inset-px before:rounded-[inherit] before:[mask-image:linear-gradient(#000_0_0),linear-gradient(#000_0_0)] before:[mask-composite:exclude] before:[mask-clip:content-box,border-box] before:p-px before:opacity-0 before:transition-opacity before:duration-300 before:[background:linear-gradient(160deg,rgba(255,255,255,0.5),rgba(255,255,255,0.1)_45%)] hover:before:opacity-100"
           >
-            <div className="group relative h-24 w-32 shrink-0 overflow-hidden rounded-lg border-2 border-white/30">
+            <div className="group w-34 shrink-0 self-start overflow-hidden rounded-lg border-2 border-white/30">
               <Image
                 src={`/${project.imageSrc}`}
-                fill
+                width={0}
+                height={0}
                 alt={project.title}
                 sizes="256px"
-                className="object-cover"
+                className="h-25 w-full"
                 quality={100}
               />
             </div>
