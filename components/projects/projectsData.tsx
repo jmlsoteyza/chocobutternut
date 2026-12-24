@@ -19,7 +19,7 @@ export const projectItems: ProjectItem[] = [
     pageLink: 'this is a page link to whole card',
     caseStudyLink: 'link',
     githubLink: 'links',
-    imageSrc: ''
+    imageSrc: 'assets/projects-images/agc-main2.png'
   },
   {
     id: 2,
@@ -30,7 +30,7 @@ export const projectItems: ProjectItem[] = [
     pageLink: 'this is a page link to whole card',
     caseStudyLink: 'link',
     githubLink: 'links',
-    imageSrc: ''
+    imageSrc: 'assets/projects-images/trueroas-main.png'
   },
   {
     id: 3,
@@ -41,6 +41,6 @@ export const projectItems: ProjectItem[] = [
     pageLink: 'this is a page link to whole card',
     caseStudyLink: 'link',
     githubLink: 'links',
-    imageSrc: ''
+    imageSrc: 'assets/projects-images/hoi.png'
   }
 ];
