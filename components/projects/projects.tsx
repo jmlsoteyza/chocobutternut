@@ -28,7 +28,7 @@ export default function Projects() {
             className="relative flex w-full cursor-pointer flex-row gap-8 rounded-lg border border-transparent px-6 py-4 text-sm [background:linear-gradient(#0c0c0f,#0c0c0f)_padding-box,linear-gradient(160deg,rgba(255,255,255,0.2),rgba(255,255,255,0.03)_40%)_border-box] before:pointer-events-none before:absolute before:-inset-px before:rounded-[inherit] before:[mask-image:linear-gradient(#000_0_0),linear-gradient(#000_0_0)] before:[mask-composite:exclude] before:[mask-clip:content-box,border-box] before:p-px before:opacity-0 before:transition-opacity before:duration-300 before:[background:linear-gradient(160deg,rgba(255,255,255,0.5),rgba(255,255,255,0.1)_45%)] hover:before:opacity-100"
           >
             {/* Using aspect ratio for each image to maintain its proportions. Images are unoptimized to prevent the blurriness caused by Next.js image optimization. */}{' '}
-            <div className="group aspect-16/10 w-42 shrink-0 translate-y-1 self-start overflow-hidden rounded-lg border-2 border-white/10 object-top">
+            <div className="group aspect-16/10 w-42 shrink-0 translate-y-3 self-start overflow-hidden rounded-lg border-3 border-white/20 object-top group-hover:border-white/75">
               <Image
                 src={`/${project.imageSrc}`}
                 width={0}
